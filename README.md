@@ -3,12 +3,26 @@
 >a basic circuit for a buck converter (12v-5v)
 
 
-## What it features
-The board includes:
+## What the circuit includes
 | part |
 | --- |
 | 2 Cap. (220 and 680 μF) |
 | inductor (33μH) |
 | LM2596 5.0 |
-| voltage display |
+| voltage display 3361BR-61|
 | 1N5822  |
+
+the ouput and input are not changable (12v in , 5v out)
+The voltage display displays the Vout
+
+## How to use
+If you want to recreate the circuit clone the repository to your PC
+then you should open the pcb file.
+Afterwards press file, fabrication Outputs , gerber
+
+<img width="1541" height="995" alt="image" src="https://github.com/user-attachments/assets/dd204661-d39a-438d-886a-923267d73aab" />
+
+After that select a direction and press plot and generate drill files
+<img width="1048" height="757" alt="image" src="https://github.com/user-attachments/assets/242918b6-6eec-4ad3-86c1-aa9b84ccfae6" />
+
+When you are done with that create a zip file with what you just exported and provide it to your pcb manufacturer.
