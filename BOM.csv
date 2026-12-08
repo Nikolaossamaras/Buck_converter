@@ -8,4 +8,5 @@ Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,I
 pcb,PCB,1,4.00,4.00,,,Grant,,,,,,,,1
 shipping,Shipping,1,17.68,17.68,,,Grant,,,,,,,,
 taxes/fees,Tax or fee,1,31.42,31.42,,,Grant,,,,,,,,
+Mini Voltmeter Panel Volt display,Part,1,0.00,0.00,https://www.daraz.com.bd/products/mini-voltmeter-panel-volt-display-led-tube-for-ups-ips-lead-acid-battery-charge-display-i316457468.html,,Grant,i already have it,,,,,,,0
 Total,,,,58.17,,,,,,,,,,,
