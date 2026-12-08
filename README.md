@@ -29,3 +29,11 @@ The voltage display displays the Vout
 <img width="1048" height="757" alt="image" src="https://github.com/user-attachments/assets/242918b6-6eec-4ad3-86c1-aa9b84ccfae6" />
 
 5.When you are done with that create a zip file with what you just exported and provide it to your pcb manufacturer.
+
+## PCB PREVIEW
+
+<img width="1313" height="874" alt="Screenshot 2026-12-07 224407" src="https://github.com/user-attachments/assets/0deefb3f-dd79-4b76-a4b6-b6acb003c708" />
+
+## Schematic 
+
+<img width="629" height="250" alt="image" src="https://github.com/user-attachments/assets/6f935c03-e813-4335-a775-d4b0e47cbd19" />
