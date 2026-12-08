@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Index,LCSC#,MPN,Package,RoHS,MOQ,Multiple
+150kHz Step-down type Adjustable 1.23V~37V 3A TO-220-5L Voltage Regulators - DC DC Switching Regulators RoHS,Part,1,1.3633,1.36,https://www.lcsc.com/product-detail/C126047.html,HTC,Grant,,1,C126047,LM2596T-ADJ,TO-220-5L,yes,1,1
+40V 1 Independent 525mV@3A 3A DO-201AD Single Diodes,Part,10,0.0421,0.42,https://www.lcsc.com/product-detail/C52023798.html,HANGYU MICROELECTRONICS,Grant,,2,C52023798,1N5822,DO-201AD,yes,10,10
+"2.5A 33uH ±10% 120mΩ Drum-core inductor Through Hole,D10xL15mm Fixed Inductors",Part,5,0.1588,0.79,https://www.lcsc.com/product-detail/C5454447.html,Shun Xiang Nuo,Grant,,3,C5454447,PK0912-330KB,"Through Hole,D10xL15mm",yes,5,5
+"680uF 25V Aluminum Electrolytic Capacitors Through Hole,D10xL16mm",Part,5,0.1842,0.92,https://www.lcsc.com/product-detail/C432439.html,Rubycon,Grant,,4,C432439,25ZLJ680M10X16,"Through Hole,D10xL16mm",yes,5,5
+"220uF 35V Aluminum Electrolytic Capacitors Through Hole,D8xL11.5mm",Part,5,0.1451,0.73,https://www.lcsc.com/product-detail/C2930533.html,Rubycon,Grant,,5,C2930533,35ZLH220MTTIT78X11.5,"Through Hole,D8xL11.5mm",yes,5,5
+2 Position Wire to Board Terminal Block Through Hole 5.08mm,Part,5,0.169,0.85,https://www.lcsc.com/product-detail/C557665.html,XINLAIYA,Grant,,6,C557665,XY128V-A-5.08-2P,"Through Hole,P=5.08mm",yes,5,5
+pcb,PCB,1,4.00,4.00,,,Grant,,,,,,,,1
+shipping,Shipping,1,17.68,17.68,,,Grant,,,,,,,,
+taxes/fees,Tax or fee,1,31.42,31.42,,,Grant,,,,,,,,
+Total,,,,58.17,,,,,,,,,,,
