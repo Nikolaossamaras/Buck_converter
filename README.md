@@ -16,13 +16,16 @@ the ouput and input are not changable (12v in , 5v out)
 The voltage display displays the Vout
 
 ## How to use
-If you want to recreate the circuit clone the repository to your PC
-then you should open the pcb file.
-Afterwards press file, fabrication Outputs , gerber
+1.If you want to recreate the circuit clone the repository to your PC
+
+2.then you should open the pcb file.
+
+3.Afterwards press file, fabrication Outputs , gerber
 
 <img width="1541" height="995" alt="image" src="https://github.com/user-attachments/assets/dd204661-d39a-438d-886a-923267d73aab" />
 
-After that select a direction and press plot and generate drill files
+4.After that select a direction and press plot and generate drill files
+
 <img width="1048" height="757" alt="image" src="https://github.com/user-attachments/assets/242918b6-6eec-4ad3-86c1-aa9b84ccfae6" />
 
-When you are done with that create a zip file with what you just exported and provide it to your pcb manufacturer.
+5.When you are done with that create a zip file with what you just exported and provide it to your pcb manufacturer.
